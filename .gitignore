@@ -1,0 +1,24 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Microsoft Office temporary and lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# Python (if analysis notebooks/scripts are added later)
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
